@@ -1,0 +1,9 @@
+node_modules/
+frames/
+out/
+stills/
+dl/
+*.wav
+voice.mp3
+package.json
+package-lock.json
